@@ -1,0 +1,159 @@
+{
+  "nav": {
+    "destinations": "Destinos",
+    "excursions": "Excursiones",
+    "howItWorks": "Cómo funciona",
+    "contact": "Contacto",
+    "language": "Idioma"
+  },
+  "hero": {
+    "title": "Descubrí el paraíso brasileño",
+    "subtitle": "Paseos en barco, buceo, buggy y mucho más en la Região dos Lagos y Río de Janeiro. Te ayudamos a elegir y coordinar la experiencia perfecta.",
+    "cta": "Ver excursiones",
+    "whatsapp": "Consultar por WhatsApp"
+  },
+  "destinations": {
+    "title": "Nuestros destinos",
+    "subtitle": "Playas paradisíacas, aguas cristalinas y paisajes inolvidables en Brasil",
+    "explore": "Explorar"
+  },
+  "categories": {
+    "title": "¿Qué querés hacer?",
+    "barco": "Paseos en barco",
+    "buggy": "Buggy",
+    "quadriciclo": "Cuatriciclo",
+    "mergulho": "Buceo",
+    "lancha": "Lancha privada",
+    "city-tour": "City tour"
+  },
+  "featured": {
+    "title": "Experiencias populares",
+    "subtitle": "Las excursiones más buscadas por nuestros clientes",
+    "viewAll": "Ver todas las excursiones",
+    "details": "Ver detalles",
+    "consult": "Consultar por WhatsApp"
+  },
+  "howItWorks": {
+    "title": "Cómo funciona",
+    "subtitle": "En cuatro pasos, elegís tu experiencia y coordinás tu paseo con nuestro equipo.",
+    "step1Title": "Explorá el catálogo",
+    "step1Desc": "Navegá por las excursiones por destino, categoría o tipo de actividad.",
+    "step2Title": "Elegí tu experiencia",
+    "step2Desc": "Conocé todos los detalles, el recorrido, la duración y qué incluye.",
+    "step3Title": "Completá los datos de tu consulta",
+    "step3Desc": "Ingresá fecha, cantidad de personas, país de origen y preferencias.",
+    "step4Title": "Coordiná y confirmá por WhatsApp",
+    "step4Desc": "Nuestro equipo confirma disponibilidad, precio final y condiciones. Reservás con tranquilidad."
+  },
+  "benefits": {
+    "title": "¿Por qué reservar con LUMAI?",
+    "bilingual": "Atención en español y portugués",
+    "bilingualDesc": "Nuestro equipo atiende en dos idiomas para asegurarse de que entiendas todo antes de reservar.",
+    "local": "Conocimiento local",
+    "localDesc": "Sabemos cuáles son los mejores horarios, condiciones y combinaciones de paseos.",
+    "transparent": "Información transparente",
+    "transparentDesc": "Mostramos solo lo que sabemos. Precios y disponibilidad se confirman antes de la reserva.",
+    "whatsapp": "Contacto directo por WhatsApp",
+    "whatsappDesc": "Sin formularios complicados. Hablá directamente con nuestro equipo por WhatsApp."
+  },
+  "gallery": {
+    "title": "Paisajes que inspiran",
+    "subtitle": "Arraial do Cabo, Búzios, Cabo Frio y Río de Janeiro"
+  },
+  "faq": {
+    "title": "Preguntas frecuentes",
+    "q1": "¿Cómo hago para reservar una excursión?",
+    "a1": "Elegís la excursión, completás el formulario con tus preferencias y hacés clic en el botón de WhatsApp. Nuestro equipo confirma disponibilidad, precio y condiciones. La reserva se finaliza por WhatsApp.",
+    "q2": "¿Los precios están en el sitio?",
+    "a2": "Los precios se consultan por WhatsApp, ya que pueden variar según la temporada, el número de personas y la disponibilidad. Nuestro equipo informa el valor actualizado antes de que confirmes.",
+    "q3": "¿Atienden en español?",
+    "a3": "¡Sí! Nuestro equipo atiende en español y portugués. Muchos de nuestros paseos también tienen guías bilingües.",
+    "q4": "Al enviar el mensaje por WhatsApp, ¿mi reserva está confirmada?",
+    "a4": "No. WhatsApp es el canal de consulta. La reserva se confirma solo cuando nuestro equipo verifica la disponibilidad y vos acordás las condiciones y el pago.",
+    "q5": "¿Cuál es la política de cancelación y reserva?",
+    "a5": "Para reservar solicitamos una seña del 10%. Si cancelás tu reserva, te devolvemos el importe de la seña. Consultanos por WhatsApp para coordinar la cancelación y la devolución correspondiente.",
+    "q6": "¿Puedo personalizar un paseo?",
+    "a6": "Algunas excursiones tienen opciones de recorrido. Consultá por WhatsApp y nuestro equipo encontrará la mejor alternativa para vos."
+  },
+  "cta": {
+    "title": "¿Listo para tu próxima aventura?",
+    "subtitle": "Hablá con nuestro equipo y planeá tu experiencia perfecta en la Região dos Lagos.",
+    "button": "Consultar por WhatsApp"
+  },
+  "footer": {
+    "description": "Experiencias turísticas en la Região dos Lagos y Río de Janeiro. Paseos, buceo, city tours y mucho más.",
+    "links": "Enlaces útiles",
+    "destinations": "Destinos",
+    "excursions": "Excursiones",
+    "privacy": "Política de privacidad",
+    "terms": "Aviso legal y términos",
+    "credits": "Créditos fotográficos",
+    "cookies": "Preferencias de cookies",
+    "cancellation": "Cancelación y seña",
+    "contact": "Contacto",
+    "navigation": "Navegación",
+    "legal": "Términos y privacidad",
+    "regionLocation": "Cabo Frio, Búzios, Arraial do Cabo y Região dos Lagos, RJ",
+    "rights": "Todos los derechos reservados.",
+    "disclaimer": "LUMAI opera como canal digital de información, catálogo y coordinación de experiencias turísticas en la Região dos Lagos y Río de Janeiro. Todas las reservas y pagos se coordinan directamente por WhatsApp."
+  },
+  "excursion": {
+    "duration": "Duración",
+    "schedule": "Horarios",
+    "capacity": "Capacidad",
+    "route": "Recorrido",
+    "includes": "Qué incluye",
+    "notIncludes": "Qué no incluye",
+    "requirements": "Requisitos",
+    "restrictions": "Restricciones",
+    "extras": "Extras y tasas",
+    "languages": "Guía",
+    "weatherNote": "Condiciones climáticas",
+    "priceNote": "Precio",
+    "whatsappButton": "Consultar por WhatsApp",
+    "whatsappAlt": "O hablanos al: ",
+    "consultWarning": "Este botón abre WhatsApp con un mensaje pre-completado. Podés revisarlo y editarlo antes de enviarlo. La reserva no está confirmada hasta que nuestro equipo verifique la disponibilidad.",
+    "backToDestination": "Volver al destino",
+    "relatedExcursions": "Otras excursiones en"
+  },
+  "form": {
+    "name": "Nombre y apellido",
+    "country": "País de origen",
+    "preferredLanguage": "Idioma preferido",
+    "date": "Fecha deseada",
+    "adults": "Adultos",
+    "minors": "Menores",
+    "minorAges": "Edades de los menores (separadas por coma)",
+    "observations": "Observaciones (opcional)",
+    "preferredTime": "Horario preferido",
+    "numAtv": "Cantidad de cuatriciclos",
+    "numDrivers": "Cantidad de conductores",
+    "numPassengers": "Cantidad de pasajeros",
+    "passengerAges": "Edades de los acompañantes",
+    "numBuggies": "Cantidad de buggies",
+    "pousada": "Posada o zona de alojamiento",
+    "routeOption": "Opción de recorrido",
+    "wantsBbq": "¿Te interesa la parrillada?",
+    "excursionType": "Excursión elegida",
+    "participant": "Participante",
+    "suitSize": "Talle de traje",
+    "weight": "Peso aproximado (kg)",
+    "shoeSize": "Número de calzado (para aletas)",
+    "openWhatsApp": "Abrir WhatsApp",
+    "required": "Campo obligatorio",
+    "validate": "Completá todos los campos obligatorios para continuar",
+    "whatsappNote": "Al hacer clic, se abrirá WhatsApp con un mensaje. Revisalo y envialo vos mismo."
+  },
+  "common": {
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "notFound": "Página no encontrada",
+    "backHome": "Volver al inicio",
+    "viewDetails": "Ver detalles",
+    "contactWhatsApp": "Hablar por WhatsApp",
+    "filterByDestination": "Filtrar por destino",
+    "filterByCategory": "Filtrar por categoría",
+    "allDestinations": "Todos los destinos",
+    "allCategories": "Todas las categorías"
+  }
+}

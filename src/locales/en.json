@@ -1,0 +1,159 @@
+{
+  "nav": {
+    "destinations": "Destinations",
+    "excursions": "Excursions",
+    "howItWorks": "How it works",
+    "contact": "Contact",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "Discover the Brazilian paradise",
+    "subtitle": "Boat trips, diving, buggies and much more in the Região dos Lagos and Rio de Janeiro. We help you choose and coordinate the perfect experience.",
+    "cta": "Browse excursions",
+    "whatsapp": "Chat on WhatsApp"
+  },
+  "destinations": {
+    "title": "Our destinations",
+    "subtitle": "Paradise beaches, crystal-clear waters and unforgettable landscapes in Brazil",
+    "explore": "Explore"
+  },
+  "categories": {
+    "title": "What do you want to do?",
+    "barco": "Boat trips",
+    "buggy": "Buggy",
+    "quadriciclo": "ATV quad",
+    "mergulho": "Scuba diving",
+    "lancha": "Private speedboat",
+    "city-tour": "City tour"
+  },
+  "featured": {
+    "title": "Popular experiences",
+    "subtitle": "The most sought-after excursions by our clients",
+    "viewAll": "View all excursions",
+    "details": "View details",
+    "consult": "Ask on WhatsApp"
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "subtitle": "In four easy steps, choose your experience and coordinate your trip with our team.",
+    "step1Title": "Explore the catalog",
+    "step1Desc": "Browse excursions by destination, category, or activity type.",
+    "step2Title": "Choose your experience",
+    "step2Desc": "Review itinerary details, duration, capacity and what's included.",
+    "step3Title": "Fill in your inquiry details",
+    "step3Desc": "Enter your preferred date, party size, country of origin, and preferences.",
+    "step4Title": "Coordinate and confirm on WhatsApp",
+    "step4Desc": "Our team confirms availability, pricing, and details. Book with total peace of mind."
+  },
+  "benefits": {
+    "title": "Why book with LUMAI?",
+    "bilingual": "Service in Spanish, Portuguese and English",
+    "bilingualDesc": "Our team operates in multiple languages to ensure you understand everything before booking.",
+    "local": "Local knowledge",
+    "localDesc": "We know the best times, conditions and combinations of tours.",
+    "transparent": "Transparent information",
+    "transparentDesc": "We only show what we know. Prices and availability are confirmed before booking.",
+    "whatsapp": "Direct WhatsApp contact",
+    "whatsappDesc": "No complicated forms. Talk directly with our team on WhatsApp."
+  },
+  "gallery": {
+    "title": "Landscapes that inspire",
+    "subtitle": "Arraial do Cabo, Búzios, Cabo Frio and Rio de Janeiro"
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "q1": "How do I book an excursion?",
+    "a1": "Choose the excursion, fill in the form with your preferences and click the WhatsApp button. Our team confirms availability, price and conditions. The booking is finalized on WhatsApp.",
+    "q2": "Are prices listed on the website?",
+    "a2": "Prices are consulted via WhatsApp, as they may vary depending on the season, number of people and availability. Our team will inform you of the updated price before you confirm.",
+    "q3": "Do you serve in English?",
+    "a3": "Yes! Our team serves in Portuguese, Spanish and English. Many of our tours also have bilingual guides.",
+    "q4": "Is my booking confirmed when I send the WhatsApp message?",
+    "a4": "No. WhatsApp is the inquiry channel. The booking is confirmed only after our team verifies availability and you agree on the conditions and payment.",
+    "q5": "What is the cancellation and deposit policy?",
+    "a5": "We require a 10% deposit to confirm your booking. If you cancel your reservation, we will refund the 10% deposit. Contact us on WhatsApp to coordinate the cancellation and refund.",
+    "q6": "Can I customize a tour?",
+    "a6": "Some excursions offer route options. Ask via WhatsApp and our team will find the best alternative for you."
+  },
+  "cta": {
+    "title": "Ready for your next adventure?",
+    "subtitle": "Talk to our team and plan your perfect experience in the Região dos Lagos.",
+    "button": "Ask on WhatsApp"
+  },
+  "footer": {
+    "description": "Tourism experiences in the Região dos Lagos and Rio de Janeiro. Boat trips, diving, city tours and much more.",
+    "links": "Useful links",
+    "destinations": "Destinations",
+    "excursions": "Excursions",
+    "privacy": "Privacy policy",
+    "terms": "Legal notice & terms",
+    "credits": "Photo credits",
+    "cookies": "Cookie preferences",
+    "cancellation": "Cancellation & deposit",
+    "contact": "Contact",
+    "navigation": "Navigation",
+    "legal": "Terms & privacy",
+    "regionLocation": "Cabo Frio, Búzios, Arraial do Cabo and Região dos Lagos, RJ",
+    "rights": "All rights reserved.",
+    "disclaimer": "LUMAI operates as a digital channel for tourism information, catalog and booking coordination in the Região dos Lagos and Rio de Janeiro. All bookings and payments are coordinated directly via WhatsApp."
+  },
+  "excursion": {
+    "duration": "Duration",
+    "schedule": "Schedules",
+    "capacity": "Capacity",
+    "route": "Itinerary",
+    "includes": "What's included",
+    "notIncludes": "What's not included",
+    "requirements": "Requirements",
+    "restrictions": "Restrictions",
+    "extras": "Extras & fees",
+    "languages": "Guide",
+    "weatherNote": "Weather conditions",
+    "priceNote": "Price",
+    "whatsappButton": "Ask on WhatsApp",
+    "whatsappAlt": "Or contact us at: ",
+    "consultWarning": "This button opens WhatsApp with a pre-filled message. You can review and edit it before sending. The booking is not confirmed until our team verifies availability.",
+    "backToDestination": "Back to destination",
+    "relatedExcursions": "Other excursions in"
+  },
+  "form": {
+    "name": "Full name",
+    "country": "Country of origin",
+    "preferredLanguage": "Preferred language",
+    "date": "Desired date",
+    "adults": "Adults",
+    "minors": "Minors",
+    "minorAges": "Ages of minors (comma separated)",
+    "observations": "Notes (optional)",
+    "preferredTime": "Preferred time",
+    "numAtv": "Number of ATVs",
+    "numDrivers": "Number of drivers",
+    "numPassengers": "Number of passengers",
+    "passengerAges": "Ages of passengers",
+    "numBuggies": "Number of buggies",
+    "pousada": "Pousada or accommodation area",
+    "routeOption": "Route option",
+    "wantsBbq": "Interested in BBQ?",
+    "excursionType": "Chosen excursion",
+    "participant": "Participant",
+    "suitSize": "Wetsuit size",
+    "weight": "Approximate weight (kg)",
+    "shoeSize": "Shoe size (for fins)",
+    "openWhatsApp": "Open WhatsApp",
+    "required": "Required field",
+    "validate": "Please fill in all required fields to continue",
+    "whatsappNote": "Clicking will open WhatsApp with a message. Review and send it yourself."
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "notFound": "Page not found",
+    "backHome": "Back to home",
+    "viewDetails": "View details",
+    "contactWhatsApp": "Chat on WhatsApp",
+    "filterByDestination": "Filter by destination",
+    "filterByCategory": "Filter by category",
+    "allDestinations": "All destinations",
+    "allCategories": "All categories"
+  }
+}
