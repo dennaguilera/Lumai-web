@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 
 type Props = { locale: string };
@@ -46,27 +47,36 @@ export default async function Benefits({ locale }: Props) {
   const t = await getTranslations({ locale, namespace: "benefits" });
 
   return (
-    <section className="py-20 px-4 sm:px-6 lg:px-8 bg-stone-50/60 border-t border-b border-stone-100">
-      <div className="max-w-7xl mx-auto">
+    <section className="relative overflow-hidden py-24 px-4 sm:px-6 lg:px-8">
+      <Image
+        src="/images/brand/praia-do-forno.jpg"
+        alt=""
+        fill
+        className="object-cover"
+        sizes="100vw"
+      />
+      <div className="absolute inset-0 bg-gradient-to-br from-teal-900/80 via-sky-900/60 to-slate-900/80" />
+
+      <div className="relative max-w-7xl mx-auto">
         <div className="text-center mb-14">
-          <h2 className="text-3xl sm:text-4xl font-bold text-stone-900 mb-4 tracking-tight">
+          <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4 tracking-tight">
             {t("title")}
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {benefits.map((b) => (
             <div
               key={b.titleKey}
-              className="text-center p-8 rounded-2xl bg-white border border-stone-200/80 hover:border-stone-300 hover:shadow-lg transition-all group flex flex-col items-center"
+              className="text-center p-8 rounded-2xl bg-white/10 backdrop-blur-md border border-white/20 hover:bg-white/15 transition-all group flex flex-col items-center"
             >
-              <div className="w-14 h-14 rounded-2xl bg-teal-50 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <div className="w-14 h-14 rounded-2xl bg-white flex items-center justify-center mb-5 shadow-md group-hover:scale-110 transition-transform">
                 {b.icon}
               </div>
-              <h3 className="font-bold text-stone-900 text-lg mb-2 group-hover:text-teal-700 transition-colors">
+              <h3 className="font-bold text-white text-lg mb-2">
                 {t(b.titleKey)}
               </h3>
-              <p className="text-stone-500 text-sm leading-relaxed mt-auto">
+              <p className="text-white/75 text-sm leading-relaxed mt-auto">
                 {t(b.descKey)}
               </p>
             </div>

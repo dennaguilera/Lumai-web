@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import Hero from "@/components/home/Hero";
+import CategoriesSection from "@/components/home/CategoriesSection";
 import DestinationsSection from "@/components/home/DestinationsSection";
 import FeaturedExcursions from "@/components/home/FeaturedExcursions";
 import HowItWorks from "@/components/home/HowItWorks";
@@ -20,9 +21,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
   const descriptions: Record<string, string> = {
-    "pt-BR": "Passeios de barco, buggy, mergulho e city tours em Arraial do Cabo, Cabo Frio, Búzios e Rio de Janeiro. Consulte pelo WhatsApp.",
-    es: "Paseos en barco, buggy, buceo y city tours en Arraial do Cabo, Cabo Frio, Búzios y Río de Janeiro. Consultá por WhatsApp.",
-    en: "Boat trips, buggy rides, diving and city tours in Arraial do Cabo, Cabo Frio, Búzios and Rio de Janeiro. Ask on WhatsApp.",
+    "pt-BR": "Passeios de barco, jet ski, mergulho, snorkel, surf, buggy, city tours e transfers em Arraial do Cabo, Cabo Frio, Búzios e Rio de Janeiro. Consulte pelo WhatsApp.",
+    es: "Paseos en barco, jet ski, buceo, snorkel, surf, buggy, city tours y transfers en Arraial do Cabo, Cabo Frio, Búzios y Río de Janeiro. Consultá por WhatsApp.",
+    en: "Boat trips, jet ski, diving, snorkeling, surfing, buggy rides, city tours and transfers in Arraial do Cabo, Cabo Frio, Búzios and Rio de Janeiro. Ask on WhatsApp.",
   };
 
   return {
@@ -46,10 +47,11 @@ export default async function HomePage({ params }: Props) {
   return (
     <>
       <Hero locale={locale} />
+      <CategoriesSection locale={locale} />
       <DestinationsSection locale={locale} />
+      <Benefits locale={locale} />
       <FeaturedExcursions locale={locale} />
       <HowItWorks locale={locale} />
-      <Benefits locale={locale} />
       <FAQ />
       <CTASection locale={locale} />
     </>

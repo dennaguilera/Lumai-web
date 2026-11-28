@@ -46,6 +46,34 @@ export default function CategoryIcon({ category, className = "w-4 h-4" }: Props)
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 18c3 1 6 1 9 0 3-1 6-1 9 0M4 14l3-5h10l4 5H4zm5-5V5l5 4" />
         </svg>
       );
+    case "jetski":
+      // Moto de agua
+      return (
+        <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2 19c2 1 4 1 6 0 2-1 4-1 6 0 2 1 4 1 6 0M3 15h15l3-3h-6l-2-3h-3l1 3H5l-2 3zm9-6l2-3h2" />
+        </svg>
+      );
+    case "surf":
+      // Tabla de surf + ola
+      return (
+        <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 3c-4 1-9 6-11 12l3 3c6-2 11-7 12-11 .5-2-2-4.5-4-4zM9 18l-3-3M2 21c2 1 4 1 6 0" />
+        </svg>
+      );
+    case "kayak":
+      // Kayak con remo
+      return (
+        <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M2 16c4 2 16 2 20 0-4-2-16-2-20 0zM5 5l14 14M4 4l2 2M18 18l2 2" />
+        </svg>
+      );
+    case "transfer":
+      // Auto
+      return (
+        <svg className={className} fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 17H3v-5l2-5h14l2 5v5h-2M5 12h14M7 17a2 2 0 104 0 2 2 0 00-4 0zm6 0a2 2 0 104 0 2 2 0 00-4 0z" />
+        </svg>
+      );
     case "city-tour":
     default:
       // Mapa / Tour guiado

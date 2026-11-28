@@ -10,6 +10,7 @@ type Props = { locale: string };
 
 export default async function FeaturedExcursions({ locale }: Props) {
   const t = await getTranslations({ locale, namespace: "featured" });
+  const tCat = await getTranslations({ locale, namespace: "categories" });
   const loc = locale as Locale;
   const excursions = getFeaturedExcursiones();
 
@@ -47,11 +48,7 @@ export default async function FeaturedExcursions({ locale }: Props) {
                     <span className="bg-white/95 backdrop-blur-sm text-stone-800 text-xs font-bold px-3 py-1 rounded-full shadow-sm flex items-center gap-1.5">
                       <CategoryIcon category={exc.category} className="w-3.5 h-3.5 text-teal-700" />
                       <span className="capitalize">
-                        {exc.category === "mergulho"
-                          ? (loc === "es" ? "Buceo" : loc === "en" ? "Diving" : "Mergulho")
-                          : exc.category === "quadriciclo"
-                          ? (loc === "es" ? "Cuatriciclo" : loc === "en" ? "ATV Quad" : "Quadriciclo")
-                          : exc.category}
+                        {tCat(exc.category)}
                       </span>
                     </span>
                   </div>

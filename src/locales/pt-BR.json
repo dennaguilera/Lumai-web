@@ -8,7 +8,7 @@
   },
   "hero": {
     "title": "Descubra o paraíso brasileiro",
-    "subtitle": "Passeios de barco, mergulho, buggy e muito mais na Região dos Lagos e Rio de Janeiro. Nós ajudamos você a escolher e coordenar a experiência perfeita.",
+    "subtitle": "Passeios de barco, jet ski, mergulho, surf, buggy e muito mais na Região dos Lagos e Rio de Janeiro. Nós ajudamos você a escolher e coordenar a experiência perfeita.",
     "cta": "Ver excursões",
     "whatsapp": "Fale pelo WhatsApp"
   },
@@ -22,8 +22,12 @@
     "barco": "Passeios de barco",
     "buggy": "Buggy",
     "quadriciclo": "Quadriciclo",
-    "mergulho": "Mergulho",
+    "mergulho": "Mergulho e snorkel",
     "lancha": "Lancha privada",
+    "jetski": "Jet ski",
+    "surf": "Surf",
+    "kayak": "Caiaque",
+    "transfer": "Transfer",
     "city-tour": "City tour"
   },
   "featured": {

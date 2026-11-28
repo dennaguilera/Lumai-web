@@ -8,7 +8,7 @@
   },
   "hero": {
     "title": "Discover the Brazilian paradise",
-    "subtitle": "Boat trips, diving, buggies and much more in the Região dos Lagos and Rio de Janeiro. We help you choose and coordinate the perfect experience.",
+    "subtitle": "Boat trips, jet ski, diving, surfing, buggies and much more in the Região dos Lagos and Rio de Janeiro. We help you choose and coordinate the perfect experience.",
     "cta": "Browse excursions",
     "whatsapp": "Chat on WhatsApp"
   },
@@ -22,8 +22,12 @@
     "barco": "Boat trips",
     "buggy": "Buggy",
     "quadriciclo": "ATV quad",
-    "mergulho": "Scuba diving",
+    "mergulho": "Diving & snorkeling",
     "lancha": "Private speedboat",
+    "jetski": "Jet ski",
+    "surf": "Surf",
+    "kayak": "Kayak",
+    "transfer": "Transfer",
     "city-tour": "City tour"
   },
   "featured": {

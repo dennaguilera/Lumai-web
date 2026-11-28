@@ -11,16 +11,20 @@ import CategoryIcon from "@/components/ui/CategoryIcon";
 
 type Props = {
   locale: Locale;
+  /** Categoría preseleccionada desde la URL: /excursiones?categoria=surf */
+  initialCategory?: string;
 };
 
-export default function CatalogClient({ locale }: Props) {
+export default function CatalogClient({ locale, initialCategory }: Props) {
   const t = useTranslations("categories");
   const tCommon = useTranslations("common");
   const tExc = useTranslations("excursion");
   const tFeatured = useTranslations("featured");
 
   const [selectedDestination, setSelectedDestination] = useState<string>("all");
-  const [selectedCategory, setSelectedCategory] = useState<string>("all");
+  const [selectedCategory, setSelectedCategory] = useState<string>(
+    initialCategory && excursiones.some((e) => e.category === initialCategory) ? initialCategory : "all"
+  );
 
   const filteredExcursions = useMemo(() => {
     return excursiones.filter((exc) => {
@@ -37,6 +41,10 @@ export default function CatalogClient({ locale }: Props) {
     { id: "quadriciclo", label: t("quadriciclo") },
     { id: "mergulho", label: t("mergulho") },
     { id: "lancha", label: t("lancha") },
+    { id: "jetski", label: t("jetski") },
+    { id: "surf", label: t("surf") },
+    { id: "kayak", label: t("kayak") },
+    { id: "transfer", label: t("transfer") },
     { id: "city-tour", label: t("city-tour") },
   ];
 
@@ -161,7 +169,7 @@ export default function CatalogClient({ locale }: Props) {
                   <div className="absolute top-3 left-3 flex gap-2">
                     <span className="bg-white/95 backdrop-blur-sm text-stone-800 text-xs font-bold px-3 py-1 rounded-full shadow-sm flex items-center gap-1.5">
                       <CategoryIcon category={exc.category} className="w-3.5 h-3.5 text-teal-700" />
-                      <span className="capitalize">{t(exc.category as "barco" | "buggy" | "quadriciclo" | "mergulho" | "lancha" | "city-tour")}</span>
+                      <span className="capitalize">{t(exc.category)}</span>
                     </span>
                   </div>
                 </div>

@@ -10,11 +10,11 @@ export default async function Hero({ locale }: Props) {
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-      {/* Background image: fotografía paradisíaca real de alta calidad de Praia do Forno, Arraial do Cabo */}
+      {/* Fondo: vista aérea de la Praia do Peró, Cabo Frio */}
       <div className="absolute inset-0">
         <Image
-          src="/images/brand/hero-praia-forno.jpg"
-          alt="Região dos Lagos — Praia do Forno, Arraial do Cabo, Brasil"
+          src="/images/brand/hero-praia-pero.jpg"
+          alt="Vista aérea de la Praia do Peró, Cabo Frio, Brasil"
           fill
           className="object-cover object-center"
           priority
@@ -33,13 +33,9 @@ export default async function Hero({ locale }: Props) {
           </span>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white leading-tight mb-6 drop-shadow-md tracking-tight">
+        <h1 className="text-4xl sm:text-5xl lg:text-7xl font-extrabold text-white leading-tight mb-10 drop-shadow-md tracking-tight">
           {t("title")}
         </h1>
-
-        <p className="text-lg sm:text-xl lg:text-2xl text-white/95 mb-10 max-w-2xl mx-auto leading-relaxed drop-shadow font-normal">
-          {t("subtitle")}
-        </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
           <Link

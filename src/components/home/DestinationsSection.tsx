@@ -11,7 +11,7 @@ export default async function DestinationsSection({ locale }: Props) {
   const loc = locale as Locale;
 
   return (
-    <section id="destinos" className="py-20 px-4 sm:px-6 lg:px-8 bg-stone-50">
+    <section id="destinos" className="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-b from-amber-50/50 to-sky-50/70">
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-14">
           <h2 className="text-3xl sm:text-4xl font-bold text-stone-900 mb-4">

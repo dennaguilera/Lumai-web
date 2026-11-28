@@ -6,6 +6,7 @@ import CatalogClient from "@/components/catalog/CatalogClient";
 
 type Props = {
   params: Promise<{ locale: string }>;
+  searchParams?: Promise<{ categoria?: string }>;
 };
 
 export function generateStaticParams() {
@@ -41,8 +42,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default async function ExcursionesPage({ params }: Props) {
+export default async function ExcursionesPage({ params, searchParams }: Props) {
   const { locale } = await params;
+  const { categoria } = (await searchParams) ?? {};
   setRequestLocale(locale);
 
   const headings: Record<string, { title: string; subtitle: string }> = {
@@ -73,7 +75,7 @@ export default async function ExcursionesPage({ params }: Props) {
         </p>
       </div>
 
-      <CatalogClient locale={locale as Locale} />
+      <CatalogClient locale={locale as Locale} initialCategory={categoria} />
     </div>
   );
 }

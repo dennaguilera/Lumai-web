@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import {
   excursiones,
@@ -62,6 +62,7 @@ export default async function ExcursionDetailPage({ params }: Props) {
   const { locale, slug } = await params;
   const loc = locale as Locale;
   setRequestLocale(locale);
+  const tCat = await getTranslations({ locale, namespace: "categories" });
 
   const excursion = getExcursionBySlug(slug);
   if (!excursion) {
@@ -141,7 +142,7 @@ export default async function ExcursionDetailPage({ params }: Props) {
                 {destinationName}
               </span>
               <span className="bg-stone-200 text-stone-700 text-xs font-semibold uppercase tracking-wider px-3 py-1 rounded-full">
-                {excursion.category}
+                {tCat(excursion.category)}
               </span>
             </div>
             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-stone-900 tracking-tight leading-tight mb-4">
@@ -380,7 +381,7 @@ export default async function ExcursionDetailPage({ params }: Props) {
                     </div>
                     <div className="p-5 flex-1 flex flex-col justify-between">
                       <div>
-                        <p className="text-xs text-teal-700 font-bold uppercase">{rel.category}</p>
+                        <p className="text-xs text-teal-700 font-bold uppercase">{tCat(rel.category)}</p>
                         <h3 className="font-bold text-stone-900 group-hover:text-teal-700 transition-colors mt-1">
                           {rel.name[loc]}
                         </h3>

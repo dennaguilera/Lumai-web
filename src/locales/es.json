@@ -8,7 +8,7 @@
   },
   "hero": {
     "title": "Descubrí el paraíso brasileño",
-    "subtitle": "Paseos en barco, buceo, buggy y mucho más en la Região dos Lagos y Río de Janeiro. Te ayudamos a elegir y coordinar la experiencia perfecta.",
+    "subtitle": "Paseos en barco, jet ski, buceo, surf, buggy y mucho más en la Região dos Lagos y Río de Janeiro. Te ayudamos a elegir y coordinar la experiencia perfecta.",
     "cta": "Ver excursiones",
     "whatsapp": "Consultar por WhatsApp"
   },
@@ -22,8 +22,12 @@
     "barco": "Paseos en barco",
     "buggy": "Buggy",
     "quadriciclo": "Cuatriciclo",
-    "mergulho": "Buceo",
+    "mergulho": "Buceo y snorkel",
     "lancha": "Lancha privada",
+    "jetski": "Jet ski",
+    "surf": "Surf",
+    "kayak": "Kayak",
+    "transfer": "Transfer",
     "city-tour": "City tour"
   },
   "featured": {

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { setRequestLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { routing } from "@/i18n/routing";
 import { destinations, getDestinationById, getExcursionesByDestination } from "@/data/excursiones";
 import type { Locale } from "@/config/site";
@@ -54,6 +54,7 @@ export default async function DestinationPage({ params }: Props) {
   const { locale, destino } = await params;
   const loc = locale as Locale;
   setRequestLocale(locale);
+  const tCat = await getTranslations({ locale, namespace: "categories" });
 
   const dest = getDestinationById(destino);
   if (!dest) {
@@ -128,7 +129,7 @@ export default async function DestinationPage({ params }: Props) {
                   />
                   <div className="absolute top-3 left-3">
                     <span className="bg-white/90 backdrop-blur-sm text-stone-800 text-xs font-bold px-3 py-1 rounded-full shadow-sm capitalize">
-                      {exc.category}
+                      {tCat(exc.category)}
                     </span>
                   </div>
                 </div>
